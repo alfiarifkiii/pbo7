@@ -1,0 +1,19 @@
+
+package tugas7;
+class Rekursif {
+    void cetak(int n) {
+        if(n == 0) return;
+        System.out.println(n);
+        cetak(n - 1);
+    }
+}
+
+
+public class no5 {
+     public static void main(String[] args) {
+        Rekursif r = new Rekursif();
+        r.cetak(5);
+    }
+}
+
+
